@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# AgentCore temporary & build files
+# (Do NOT ignore agentcore.json, aws-targets.json, or cdk source files)
+agentcore/.cache/
+agentcore/.cli/
+agentcore/.env.local
+agentcore/cdk/node_modules/
+agentcore/cdk/cdk.out/
+agentcore/cdk/dist/
+
+# Logs & Traces
+*.log
